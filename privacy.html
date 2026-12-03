@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>MoveMeal 隱私權政策</title>
+<title>MoveMeal 隱私權政策 · Privacy Policy</title>
 <style>
   :root {
     --bg: #FAF8F3; --surface: #FFFFFF; --text: #1F2420; --muted: #6B6F6A;
@@ -15,23 +15,32 @@
   * { box-sizing: border-box; }
   body {
     margin: 0; background: var(--bg); color: var(--text);
-    font: 16px/1.75 -apple-system, BlinkMacSystemFont, "PingFang TC", "Noto Sans TC", sans-serif;
+    font: 16px/1.75 -apple-system, BlinkMacSystemFont, "PingFang TC", "Hiragino Sans", "Apple SD Gothic Neo", "Noto Sans TC", sans-serif;
   }
   main { max-width: 720px; margin: 0 auto; padding: 32px 16px 64px; }
-  h1 { font-size: 1.6rem; margin: 0 0 4px; }
+  h1 { font-size: 1.6rem; margin: 0 0 8px; }
+  section > h1 { margin-top: 56px; padding-top: 24px; border-top: 1px solid var(--border); }
+  section:first-of-type > h1 { margin-top: 24px; padding-top: 0; border-top: 0; }
   h2 { font-size: 1.1rem; margin: 32px 0 8px; color: var(--accent); }
+  nav { display: flex; flex-wrap: wrap; gap: 8px 16px; margin: 0 0 8px; }
   .date { color: var(--muted); font-size: .9rem; margin: 0 0 24px; }
   .summary { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 16px 20px; }
   .summary ul { margin: 0; padding-left: 1.2em; }
   ul { padding-left: 1.2em; }
   li { margin: 4px 0; }
-  a { color: var(--accent); }
+  a { color: var(--accent); overflow-wrap: anywhere; }
 </style>
 </head>
 <body>
 <main>
+  <nav aria-label="Language">
+    <a href="#zh">繁體中文</a><a href="#en">English</a><a href="#ja">日本語</a><a href="#ko">한국어</a>
+  </nav>
+
+  <!-- ===================== 繁體中文 ===================== -->
+  <section id="zh" lang="zh-Hant">
   <h1>MoveMeal 隱私權政策</h1>
-  <p class="date">生效日期：2026 年 11 月 21 日</p>
+  <p class="date">生效日期：2026 年 12 月 3 日</p>
 
   <div class="summary">
     <strong>重點摘要</strong>
@@ -49,18 +58,19 @@
     <li><strong>Apple 健康資料（HealthKit）</strong>：經你同意後，App 會讀取步數、活動能量、體能訓練、睡眠、心率、心率變異度、靜止心率、體重、體脂率、除脂體重等資料，用來計算消耗熱量、分析睡眠與恢復狀況、畫出趨勢圖；也會把你在 App 記的飲食、飲水、運動、體重、體脂率寫回「健康」App。HealthKit 資料只在你的裝置上使用，不會傳給我們或第三方，也不會用於廣告。</li>
     <li><strong>Apple Watch、小工具與動態島</strong>：今天的熱量、飲水等摘要會傳到你配對的 Apple Watch，並存一份在裝置上給主畫面小工具、鎖定畫面與動態島顯示。這些都只在你自己的裝置之間，不經過我們。</li>
     <li><strong>麥克風與語音辨識</strong>：用語音記錄時，App 會錄下你說的話，交給 Apple 的語音辨識轉成文字。依 Apple 的設計，語音可能會送到 Apple 的伺服器處理，適用 Apple 的隱私權政策。錄音不會保存。</li>
+    <li><strong>Siri 與捷徑</strong>：透過 Siri 記錄或查詢時，你說的話由 Apple 處理，適用 Apple 的隱私權政策；App 收到的內容跟在 App 裡記錄時一樣處理。</li>
     <li><strong>訂閱狀態</strong>：付款由 Apple 處理。App 只會向 App Store 確認你目前有哪個訂閱方案，拿不到你的付款資訊。</li>
   </ul>
 
   <h2>2. 朋友隊伍（選用）</h2>
-  <p>只有你自己建立或用邀請碼加入朋友隊伍時才會啟用。啟用後，App 會把以下資料存在 Apple iCloud 上 MoveMeal 的公開資料庫（CloudKit，不佔用你自己的 iCloud 空間），只用隨機的隊伍代碼標示，讓<strong>同一隊的成員</strong>看得到：你設定的顯示名稱、每天的攝取與消耗熱量、當天有沒有達標、連續達標天數；以及（預設開啟、可在隊伍頁關閉）你剛完成的運動：種類、時間、消耗熱量、該次運動的平均心率，隊友的手機會收到通知（一週後自動刪除，退出隊伍或清除資料時也會刪除）。不會分享飲食內容、體重、睡眠等其他資料。這些資料存在 iCloud，適用 Apple 的隱私權政策；我們只會在處理問題時透過 Apple 的 CloudKit 管理工具查看，不會另外保存或用於其他用途。退出隊伍（或清除本機資料）時會刪除你在隊伍裡的資料；隊長解散隊伍時隊伍會被刪除，隊長也可以把成員移出隊伍（被移出的人看不到隊伍、也不能再用邀請碼加入）。</p>
+  <p>只有你自己建立或用邀請碼加入朋友隊伍時才會啟用。啟用後，App 會把以下資料存在 Apple iCloud 上 MoveMeal 的公開資料庫（CloudKit，不佔用你自己的 iCloud 空間），只用隨機的隊伍代碼標示，讓<strong>同一隊的成員</strong>看得到：你設定的顯示名稱、每天的攝取與消耗熱量、當天有沒有達標、連續達標天數；以及（預設開啟、可在隊伍頁關閉）你剛完成的運動：種類、時間、消耗熱量、該次運動的平均心率，隊友的手機會收到通知（一週後自動刪除，退出隊伍或清除資料時也會刪除）。如果你替某位隊友寫了一句專屬的話，這句話會跟著這次運動分享一起存起來，只有那位隊友的通知會顯示。不會分享飲食內容、體重、睡眠等其他資料。這些資料存在 iCloud，適用 Apple 的隱私權政策；我們只會在處理問題時透過 Apple 的 CloudKit 管理工具查看，不會另外保存或用於其他用途。退出隊伍（或清除本機資料）時會刪除你在隊伍裡的資料；隊長解散隊伍時隊伍會被刪除，隊長也可以把成員移出隊伍（被移出的人看不到隊伍、也不能再用邀請碼加入）。</p>
 
   <h2>3. AI 估算熱量</h2>
   <ul>
     <li><strong>預設：裝置端 AI</strong>。支援 Apple Intelligence 的裝置會直接在手機上估算，資料不會離開裝置。</li>
-    <li><strong>沒有 Apple Intelligence 的裝置：MoveMeal 的 AI 伺服器</strong>。手機不支援或沒開啟 Apple Intelligence、也沒有填自己的 API key 時，App 會把<strong>你用語音或打字說的那句話</strong>傳到我們的 AI 伺服器（目前由我們自己的電腦運行開源模型），用來拆解食物並估算熱量與營養素。使用「下一餐吃什麼？」時，還會送出你近 7 天記錄的食物名稱與熱量、蛋白質、碳水、脂肪，以及你的目標、今天還能吃的熱量和體重，用來產生建議。我們只用這些內容產生結果，不會把它們跟你的身分連結、不會保存內容，也不會用來訓練模型或分享給第三方。</li>
+    <li><strong>沒有 Apple Intelligence 的裝置：MoveMeal 的 AI 伺服器</strong>。手機不支援或沒開啟 Apple Intelligence、也沒有填自己的 API key 時，App 會把<strong>你用語音或打字說的那句話</strong>傳到我們的 AI 伺服器（目前由我們自己的電腦運行開源模型，包括我們自己微調的版本），用來拆解食物並估算熱量與營養素。使用「下一餐吃什麼？」時，還會送出你近 7 天記錄的食物名稱與熱量、蛋白質、碳水、脂肪，以及你的目標、今天還能吃的熱量和體重，用來產生建議。我們只用這些內容產生結果，不會把它們跟你的身分連結、不會保存內容，也不會用來訓練模型或分享給第三方。你也可以在「我的 → AI 估算」主動選用這台伺服器。</li>
     <li><strong>選用：你自己的雲端 AI API key</strong>。如果你在「我的 → AI 估算」選了 Claude（Anthropic）、ChatGPT（OpenAI）或 Gemini（Google），並填入自己的 API key，App 會把<strong>你用語音或打字說的那句話</strong>（用來判斷要記錄還是刪除紀錄、估算食物的熱量與營養素；句子裡如果提到體重、體脂等數字也會一起送出），每日建議用到的<strong>當天攝取／消耗熱量與目標</strong>，以及「下一餐吃什麼？」用到的<strong>近 7 天飲食紀錄、目標、今天還能吃的熱量與體重</strong>，直接傳給你選的服務。這些資料的處理方式依該服務的條款和隱私權政策而定，我們不會經手。API key 存在裝置的鑰匙圈（Keychain）。</li>
-    <li><strong>選用：你自己的電腦</strong>。如果你選了「我的電腦」並填入自己架設的 AI 伺服器網址，上面同樣的內容會傳到那台伺服器，由你自己管理。</li>
+    <li><strong>選用：你自己的電腦</strong>。如果你選了「我的電腦（自訂伺服器）」並填入自己架設的 AI 伺服器網址，上面同樣的內容會傳到那台伺服器，由你自己管理。</li>
   </ul>
 
   <h2>4. 廣告（僅免費版）</h2>
@@ -88,10 +98,220 @@
   <p>MoveMeal 不是為 13 歲以下兒童設計的，我們也不會刻意收集兒童的資料。</p>
 
   <h2>8. 政策更新</h2>
-  <p>如果之後新增功能、改變資料的處理方式，我們會更新本頁並修改上方的生效日期。</p>
+  <p>如果之後新增功能、改變資料的處理方式，我們會更新本頁並修改上方的生效日期。本政策以繁體中文版為準，其他語言版本僅供參考。</p>
 
   <h2>9. 聯絡我們</h2>
   <p>對隱私權有任何問題，請寄信到：<a href="mailto:claud25315488@gmail.com">claud25315488@gmail.com</a></p>
+  </section>
+
+  <!-- ===================== English ===================== -->
+  <section id="en" lang="en">
+  <h1>MoveMeal Privacy Policy</h1>
+  <p class="date">Effective date: December 3, 2026</p>
+
+  <div class="summary">
+    <strong>Summary</strong>
+    <ul>
+      <li>MoveMeal has no accounts. Your records stay on your device and in Apple's Health app if you allow it. Only when your iPhone doesn't support Apple Intelligence do AI estimates go through our AI server, and nothing is stored there.</li>
+      <li>Your health data is never used for advertising, sold, or used for marketing.</li>
+      <li>The free version shows Google AdMob ads. Ads are personalized only if you allow tracking when the system asks.</li>
+      <li>What you say about your meals is sent to a cloud AI service only if you enter your own API key for that service in the app.</li>
+    </ul>
+  </div>
+
+  <h2>1. What data we handle</h2>
+  <ul>
+    <li><strong>Records you enter</strong>: food, water, workouts (including the exercises, weights, reps and set notes you write for strength training), weight, body fat, muscle mass, sleep, fasting, and your profile (goal, sex, age, height, weight), used to calculate calories and nutrition. This data is stored in the app's database on your device and is not uploaded to us.</li>
+    <li><strong>Apple Health (HealthKit)</strong>: with your permission, the app reads steps, active energy, workouts, sleep, heart rate, heart rate variability, resting heart rate, weight, body fat and lean body mass to calculate calories burned, analyze sleep and recovery, and draw trend charts. It also writes the food, water, workouts, weight and body fat you log back to the Health app. HealthKit data is used only on your device; it is never sent to us or to third parties and never used for advertising.</li>
+    <li><strong>Apple Watch, widgets and Dynamic Island</strong>: a summary of today's calories and water is sent to your paired Apple Watch and stored on the device for Home Screen widgets, the Lock Screen and Dynamic Island. This stays between your own devices and never passes through us.</li>
+    <li><strong>Microphone and speech recognition</strong>: when you log by voice, the app records what you say and passes it to Apple's speech recognition to turn it into text. By Apple's design, audio may be processed on Apple's servers under Apple's privacy policy. Recordings are not kept.</li>
+    <li><strong>Siri and Shortcuts</strong>: when you log or ask something through Siri, what you say is processed by Apple under Apple's privacy policy. What the app receives is handled the same way as logging inside the app.</li>
+    <li><strong>Subscription status</strong>: payments are handled by Apple. The app only checks with the App Store which plan you currently have and never sees your payment information.</li>
+  </ul>
+
+  <h2>2. Friends Team (optional)</h2>
+  <p>This is turned on only when you create a team or join one with an invite code. The app then stores the following in MoveMeal's public database on Apple iCloud (CloudKit; it does not use your own iCloud storage), labeled only with a random team code, so that <strong>members of the same team</strong> can see it: the display name you set, your daily calories eaten and burned, whether you hit your goal that day, and your streak; and (on by default, can be turned off on the team screen) the workout you just finished: type, time, calories burned and average heart rate for that workout, which also sends a notification to your teammates (deleted automatically after one week, and when you leave the team or clear your data). If you write a personal line for a specific teammate, it is stored with that workout share and shown only in that teammate's notification. Your food, weight, sleep and other data are not shared. This data is stored in iCloud under Apple's privacy policy. We only look at it through Apple's CloudKit tools when handling a problem, and we do not keep it separately or use it for anything else. Leaving the team (or clearing local data) deletes your data in the team. When the team leader disbands the team it is deleted; the leader can also remove members (removed members can no longer see the team or rejoin with the invite code).</p>
+
+  <h2>3. AI calorie estimates</h2>
+  <ul>
+    <li><strong>Default: on-device AI</strong>. Devices that support Apple Intelligence estimate directly on the iPhone, and the data never leaves the device.</li>
+    <li><strong>Devices without Apple Intelligence: MoveMeal's AI server</strong>. If your iPhone doesn't support or hasn't turned on Apple Intelligence and you haven't entered your own API key, the app sends <strong>the sentence you said or typed</strong> to our AI server (currently open-source models, including our own fine-tuned version, running on our own computer) to split it into foods and estimate calories and nutrients. When you use “What to eat next?”, it also sends the food names, calories, protein, carbs and fat you logged in the last 7 days, plus your goal, the calories you have left today and your weight, to generate suggestions. We use this content only to produce the result. We do not link it to your identity, do not store it, and do not use it to train models or share it with third parties. You can also choose this server yourself in Profile → AI Estimates.</li>
+    <li><strong>Optional: your own cloud AI API key</strong>. If you choose Claude (Anthropic), ChatGPT (OpenAI) or Gemini (Google) in Profile → AI Estimates and enter your own API key, the app sends <strong>the sentence you said or typed</strong> (to decide whether to log or delete a record and to estimate calories and nutrients; any weight or body fat numbers in the sentence are sent too), <strong>today's calories eaten and burned and your goal</strong> for daily tips, and <strong>your last 7 days of food records, goal, calories left today and weight</strong> for “What to eat next?” directly to that service. How that service handles the data depends on its own terms and privacy policy; it does not pass through us. Your API key is stored in the device Keychain.</li>
+    <li><strong>Optional: your own computer</strong>. If you choose “My computer (custom server)” and enter the address of an AI server you run yourself, the same content is sent to that server, which you manage.</li>
+  </ul>
+
+  <h2>4. Ads (free version only)</h2>
+  <p>The free version uses Google AdMob to show banner ads. Google may collect device identifiers, IP address, approximate location and ad interaction data to serve and measure ads. See <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">How Google uses information from sites or apps that use its services</a>.</p>
+  <ul>
+    <li>The app gets the advertising identifier (IDFA) and shows personalized ads only if you choose Allow when the system's App Tracking Transparency prompt asks. Otherwise it still shows non-personalized ads. You can change this anytime in Settings → Privacy &amp; Security → Tracking.</li>
+    <li>Your food, workout, sleep and health data are never provided to ad services.</li>
+    <li>With a Plus or AI plan subscription, the app doesn't load ads or ask for tracking permission.</li>
+  </ul>
+
+  <h2>5. Other network connections</h2>
+  <ul>
+    <li>The app checks the App Store for the latest version number to remind you to update. This request contains no personal data.</li>
+    <li>Meal and fasting reminders are local notifications on your device and don't go through any server.</li>
+  </ul>
+
+  <h2>6. Data retention and deletion</h2>
+  <ul>
+    <li>You can delete all records in Profile → Clear Local Data, or by deleting the app.</li>
+    <li>Data written to the Health app can be viewed and deleted in the Health app, where you can also revoke MoveMeal's read and write access.</li>
+    <li>Our AI server doesn't store what you send, so there is no separately stored data to delete.</li>
+  </ul>
+
+  <h2>7. Children's privacy</h2>
+  <p>MoveMeal is not designed for children under 13, and we do not knowingly collect children's data.</p>
+
+  <h2>8. Changes to this policy</h2>
+  <p>If we add features or change how data is handled, we will update this page and the effective date above. The Traditional Chinese version of this policy prevails; other languages are provided for reference.</p>
+
+  <h2>9. Contact us</h2>
+  <p>For any privacy questions, email <a href="mailto:claud25315488@gmail.com">claud25315488@gmail.com</a>.</p>
+  </section>
+
+  <!-- ===================== 日本語 ===================== -->
+  <section id="ja" lang="ja">
+  <h1>MoveMeal プライバシーポリシー</h1>
+  <p class="date">施行日：2026年12月3日</p>
+
+  <div class="summary">
+    <strong>概要</strong>
+    <ul>
+      <li>MoveMeal にはアカウント機能がありません。記録はお使いの端末と、許可した場合は Apple の「ヘルスケア」App にのみ保存されます。iPhone が Apple Intelligence に対応していない場合に限り、AI 推定に当社の AI サーバーを使いますが、内容は保存しません。</li>
+      <li>健康データを広告配信、販売、マーケティングに使うことはありません。</li>
+      <li>無料版では Google AdMob の広告を表示します。システムの確認でトラッキングを許可した場合に限り、パーソナライズ広告になります。</li>
+      <li>食事の内容がクラウド AI サービスに送られるのは、ご自身で App にそのサービスの API キーを入力した場合のみです。</li>
+    </ul>
+  </div>
+
+  <h2>1. 取り扱うデータ</h2>
+  <ul>
+    <li><strong>入力した記録</strong>：食事、水分、ワークアウト（筋トレのメモに書いた種目・重量・回数・セット数を含む）、体重、体脂肪率、筋肉量、睡眠、断食、およびプロフィール（目標、性別、年齢、身長、体重）。カロリーと栄養の計算に使います。これらは端末上の App のデータベースに保存され、当社にはアップロードされません。</li>
+    <li><strong>Apple ヘルスケア（HealthKit）</strong>：許可いただいた場合、歩数、アクティブエネルギー、ワークアウト、睡眠、心拍数、心拍変動、安静時心拍数、体重、体脂肪率、除脂肪体重などを読み取り、消費カロリーの計算、睡眠と回復の分析、推移グラフの表示に使います。また、App で記録した食事、水分、ワークアウト、体重、体脂肪率をヘルスケア App に書き込みます。HealthKit のデータは端末上でのみ使用し、当社や第三者に送信したり広告に使ったりすることはありません。</li>
+    <li><strong>Apple Watch、ウィジェット、Dynamic Island</strong>：今日のカロリーや水分などの概要を、ペアリングした Apple Watch に送信し、ホーム画面のウィジェット、ロック画面、Dynamic Island 表示用に端末へ保存します。これらはご自身の端末間のみでやり取りされ、当社を経由しません。</li>
+    <li><strong>マイクと音声認識</strong>：音声で記録するとき、App は話した内容を録音し、Apple の音声認識でテキストに変換します。Apple の仕様により、音声が Apple のサーバーで処理される場合があり、Apple のプライバシーポリシーが適用されます。録音は保存しません。</li>
+    <li><strong>Siri とショートカット</strong>：Siri で記録や確認をするとき、話した内容は Apple が処理し、Apple のプライバシーポリシーが適用されます。App が受け取った内容は、App 内で記録したときと同じように扱います。</li>
+    <li><strong>サブスクリプションの状態</strong>：支払いは Apple が処理します。App は現在のプランを App Store に確認するだけで、支払い情報を取得することはありません。</li>
+  </ul>
+
+  <h2>2. 友達チーム（任意）</h2>
+  <p>ご自身でチームを作成するか、招待コードで参加した場合のみ有効になります。有効にすると、以下のデータを Apple iCloud 上の MoveMeal の公開データベース（CloudKit。ご自身の iCloud 容量は使いません）に、ランダムなチームコードだけを付けて保存し、<strong>同じチームのメンバー</strong>が見られるようにします：設定した表示名、毎日の摂取・消費カロリー、その日の目標達成の有無、連続達成日数。また（初期設定でオン、チーム画面でオフにできます）直前に終えたワークアウトの種類、時間、消費カロリー、そのワークアウトの平均心拍数を共有し、チームメイトに通知が届きます（1週間後に自動で削除され、チームを抜けたときやデータを消去したときも削除されます）。特定のチームメイトに向けてひとことを書いた場合、そのひとことはこのワークアウト共有と一緒に保存され、そのチームメイトの通知にだけ表示されます。食事内容、体重、睡眠などその他のデータは共有しません。これらのデータは iCloud に保存され、Apple のプライバシーポリシーが適用されます。当社は問題対応の際に Apple の CloudKit 管理ツールで確認することがあるだけで、別途保存したり他の目的に使ったりすることはありません。チームを抜ける（または端末データを消去する）と、チーム内のご自身のデータは削除されます。リーダーがチームを解散するとチームは削除されます。リーダーはメンバーをチームから外すこともでき、外されたメンバーはチームを見られず、招待コードで再参加することもできません。</p>
+
+  <h2>3. AI によるカロリー推定</h2>
+  <ul>
+    <li><strong>初期設定：端末上の AI</strong>。Apple Intelligence に対応した端末では iPhone 上で直接推定し、データは端末の外に出ません。</li>
+    <li><strong>Apple Intelligence 非対応の端末：MoveMeal の AI サーバー</strong>。iPhone が Apple Intelligence に対応していない、またはオンにしておらず、ご自身の API キーも入力していない場合、App は<strong>音声または入力した文章</strong>を当社の AI サーバー（現在は当社のコンピュータで動作するオープンソースモデルで、当社が独自に調整したものを含みます）に送り、食品に分けてカロリーと栄養素を推定します。「次の食事は何にする？」を使うと、直近7日間に記録した食品名とカロリー、たんぱく質、炭水化物、脂質、さらに目標、今日あと食べられるカロリー、体重も送信し、提案を作成します。これらの内容は結果の作成にのみ使い、身元と結び付けたり、保存したり、モデルの学習に使ったり、第三者と共有したりすることはありません。「マイページ → AI推定」でこのサーバーを自分で選ぶこともできます。</li>
+    <li><strong>任意：ご自身のクラウド AI の API キー</strong>。「マイページ → AI推定」で Claude（Anthropic）、ChatGPT（OpenAI）、Gemini（Google）を選び、ご自身の API キーを入力した場合、App は<strong>音声または入力した文章</strong>（記録するか削除するかの判断と、食品のカロリー・栄養素の推定に使います。文章に体重や体脂肪率などの数値が含まれる場合はそれも送信されます）、毎日のアドバイスに使う<strong>今日の摂取・消費カロリーと目標</strong>、「次の食事は何にする？」に使う<strong>直近7日間の食事記録、目標、今日あと食べられるカロリー、体重</strong>を、選んだサービスに直接送信します。データの取り扱いはそのサービスの規約とプライバシーポリシーによります。当社は関与しません。API キーは端末のキーチェーンに保存されます。</li>
+    <li><strong>任意：ご自身のコンピュータ</strong>。「自分のコンピュータ（カスタムサーバー）」を選び、ご自身で用意した AI サーバーのアドレスを入力した場合、上記と同じ内容がそのサーバーに送信され、ご自身で管理することになります。</li>
+  </ul>
+
+  <h2>4. 広告（無料版のみ）</h2>
+  <p>無料版では Google AdMob でバナー広告を表示します。Google は広告の配信と効果測定のために、端末識別子、IP アドレス、おおよその位置情報、広告とのやり取りのデータを収集する場合があります。詳しくは <a href="https://policies.google.com/technologies/partner-sites?hl=ja" rel="noopener">Google のサービスを使用するサイトやアプリから収集した情報の Google による使用</a> をご覧ください。</p>
+  <ul>
+    <li>システムの「App のトラッキングの透明性」の確認で許可した場合に限り、App は広告識別子（IDFA）を取得し、パーソナライズ広告を表示します。許可しない場合も、パーソナライズされていない広告は表示されます。設定はいつでも「設定 → プライバシーとセキュリティ → トラッキング」で変更できます。</li>
+    <li>食事、運動、睡眠、健康のデータを広告サービスに提供することはありません。</li>
+    <li>Plus または AI プランを購読すると、広告の読み込みもトラッキング許可の確認も行いません。</li>
+  </ul>
+
+  <h2>5. その他の通信</h2>
+  <ul>
+    <li>アップデートをお知らせするため、App Store に最新のバージョン番号を問い合わせます。この問い合わせに個人データは含まれません。</li>
+    <li>食事や断食のリマインダーは端末上のローカル通知で、サーバーを経由しません。</li>
+  </ul>
+
+  <h2>6. データの保存と削除</h2>
+  <ul>
+    <li>「マイページ → 端末データを消去」ですべての記録を削除できます。App を削除しても削除されます。</li>
+    <li>ヘルスケア App に書き込んだデータは、ヘルスケア App で確認・削除でき、MoveMeal の読み取り・書き込みの許可もそこで取り消せます。</li>
+    <li>当社の AI サーバーは送信された内容を保存しないため、別途削除が必要なデータはありません。</li>
+  </ul>
+
+  <h2>7. 子どものプライバシー</h2>
+  <p>MoveMeal は13歳未満の子ども向けに設計されておらず、子どものデータを意図的に収集することはありません。</p>
+
+  <h2>8. ポリシーの変更</h2>
+  <p>機能の追加やデータの取り扱いの変更があった場合は、このページと上記の施行日を更新します。本ポリシーは繁体字中国語版を正本とし、その他の言語版は参考訳です。</p>
+
+  <h2>9. お問い合わせ</h2>
+  <p>プライバシーに関するご質問は <a href="mailto:claud25315488@gmail.com">claud25315488@gmail.com</a> までメールでお問い合わせください。</p>
+  </section>
+
+  <!-- ===================== 한국어 ===================== -->
+  <section id="ko" lang="ko">
+  <h1>MoveMeal 개인정보 처리방침</h1>
+  <p class="date">시행일: 2026년 12월 3일</p>
+
+  <div class="summary">
+    <strong>요약</strong>
+    <ul>
+      <li>MoveMeal에는 계정 기능이 없습니다. 기록은 사용자의 기기와, 허용한 경우 Apple '건강' 앱에만 저장됩니다. iPhone이 Apple Intelligence를 지원하지 않는 경우에만 AI 추정에 MoveMeal AI 서버를 사용하며, 내용은 저장하지 않습니다.</li>
+      <li>건강 데이터는 광고, 판매, 마케팅에 사용하지 않습니다.</li>
+      <li>무료 버전에는 Google AdMob 광고가 표시됩니다. 시스템이 물을 때 추적을 허용한 경우에만 맞춤형 광고가 표시됩니다.</li>
+      <li>식사 내용이 클라우드 AI 서비스로 전송되는 것은 사용자가 앱에 해당 서비스의 API 키를 직접 입력한 경우뿐입니다.</li>
+    </ul>
+  </div>
+
+  <h2>1. 처리하는 데이터</h2>
+  <ul>
+    <li><strong>입력한 기록</strong>: 식사, 물, 운동(근력 운동 메모에 적은 종목, 무게, 횟수, 세트 수 포함), 체중, 체지방률, 근육량, 수면, 단식, 그리고 프로필(목표, 성별, 나이, 키, 체중)이며, 칼로리와 영양을 계산하는 데 사용합니다. 이 데이터는 기기의 앱 데이터베이스에 저장되며 MoveMeal로 업로드되지 않습니다.</li>
+    <li><strong>Apple 건강(HealthKit)</strong>: 사용자가 허용하면 걸음 수, 활동 에너지, 운동, 수면, 심박수, 심박 변이, 안정 시 심박수, 체중, 체지방률, 제지방량 등을 읽어 소모 칼로리 계산, 수면과 회복 분석, 추이 그래프 표시에 사용합니다. 또한 앱에서 기록한 식사, 물, 운동, 체중, 체지방률을 건강 앱에 기록합니다. HealthKit 데이터는 기기에서만 사용하며, MoveMeal이나 제3자에게 보내거나 광고에 사용하지 않습니다.</li>
+    <li><strong>Apple Watch, 위젯, Dynamic Island</strong>: 오늘의 칼로리와 물 섭취 요약을 연결된 Apple Watch로 보내고, 홈 화면 위젯, 잠금 화면, Dynamic Island 표시를 위해 기기에 저장합니다. 이 데이터는 사용자 본인의 기기 사이에서만 오가며 MoveMeal을 거치지 않습니다.</li>
+    <li><strong>마이크와 음성 인식</strong>: 음성으로 기록할 때 앱은 사용자가 말한 내용을 녹음해 Apple 음성 인식으로 텍스트로 변환합니다. Apple의 설계에 따라 음성이 Apple 서버에서 처리될 수 있으며 Apple의 개인정보 처리방침이 적용됩니다. 녹음은 저장하지 않습니다.</li>
+    <li><strong>Siri 및 단축어</strong>: Siri로 기록하거나 조회할 때 사용자가 말한 내용은 Apple이 처리하며 Apple의 개인정보 처리방침이 적용됩니다. 앱이 받은 내용은 앱 안에서 기록할 때와 같은 방식으로 처리합니다.</li>
+    <li><strong>구독 상태</strong>: 결제는 Apple이 처리합니다. 앱은 현재 어떤 요금제를 이용 중인지 App Store에 확인할 뿐이며, 결제 정보는 받지 않습니다.</li>
+  </ul>
+
+  <h2>2. 친구 팀(선택)</h2>
+  <p>사용자가 직접 팀을 만들거나 초대 코드로 참여한 경우에만 사용됩니다. 사용하면 앱은 다음 데이터를 Apple iCloud에 있는 MoveMeal 공개 데이터베이스(CloudKit, 사용자의 iCloud 용량은 사용하지 않음)에 무작위 팀 코드로만 표시해 저장하며, <strong>같은 팀 멤버</strong>가 볼 수 있습니다: 사용자가 설정한 표시 이름, 하루 섭취·소모 칼로리, 그날 목표 달성 여부, 연속 달성 일수. 또한(기본값은 켜짐, 팀 화면에서 끌 수 있음) 방금 마친 운동의 종류, 시간, 소모 칼로리, 해당 운동의 평균 심박수를 공유하며 팀원에게 알림이 갑니다(1주일 후 자동 삭제되며, 팀을 나가거나 데이터를 삭제할 때도 삭제됨). 특정 팀원에게 한마디를 적으면, 그 한마디는 이 운동 공유와 함께 저장되어 해당 팀원의 알림에만 표시됩니다. 식사 내용, 체중, 수면 등 그 밖의 데이터는 공유하지 않습니다. 이 데이터는 iCloud에 저장되며 Apple의 개인정보 처리방침이 적용됩니다. MoveMeal은 문제를 처리할 때 Apple의 CloudKit 관리 도구로 확인할 뿐이며, 따로 저장하거나 다른 목적으로 사용하지 않습니다. 팀을 나가면(또는 로컬 데이터를 삭제하면) 팀에 있던 사용자의 데이터가 삭제됩니다. 팀장이 팀을 해산하면 팀이 삭제되며, 팀장은 멤버를 내보낼 수도 있습니다(내보내진 멤버는 팀을 볼 수 없고 초대 코드로 다시 참여할 수도 없음).</p>
+
+  <h2>3. AI 칼로리 추정</h2>
+  <ul>
+    <li><strong>기본값: 기기 내 AI</strong>. Apple Intelligence를 지원하는 기기는 iPhone에서 바로 추정하며, 데이터가 기기 밖으로 나가지 않습니다.</li>
+    <li><strong>Apple Intelligence를 지원하지 않는 기기: MoveMeal AI 서버</strong>. iPhone이 Apple Intelligence를 지원하지 않거나 켜지 않았고, 본인의 API 키도 입력하지 않은 경우, 앱은 <strong>음성이나 입력으로 말한 문장</strong>을 MoveMeal AI 서버(현재 MoveMeal의 컴퓨터에서 실행되는 오픈소스 모델이며, MoveMeal이 직접 미세 조정한 버전 포함)로 보내 음식으로 나누고 칼로리와 영양소를 추정합니다. '다음 끼니는 뭘 먹을까요?'를 사용하면 최근 7일간 기록한 음식 이름과 칼로리, 단백질, 탄수화물, 지방, 그리고 목표, 오늘 남은 칼로리, 체중도 함께 보내 추천을 만듭니다. 이 내용은 결과를 만드는 데만 사용하며, 신원과 연결하거나 저장하거나 모델 학습에 사용하거나 제3자와 공유하지 않습니다. '내 정보 → AI 추정'에서 이 서버를 직접 선택할 수도 있습니다.</li>
+    <li><strong>선택: 본인의 클라우드 AI API 키</strong>. '내 정보 → AI 추정'에서 Claude(Anthropic), ChatGPT(OpenAI), Gemini(Google)를 선택하고 본인의 API 키를 입력하면, 앱은 <strong>음성이나 입력으로 말한 문장</strong>(기록할지 삭제할지 판단하고 음식의 칼로리와 영양소를 추정하는 데 사용하며, 문장에 체중이나 체지방률 같은 숫자가 있으면 함께 전송됨), 하루 조언에 쓰는 <strong>오늘의 섭취·소모 칼로리와 목표</strong>, '다음 끼니는 뭘 먹을까요?'에 쓰는 <strong>최근 7일간의 식사 기록, 목표, 오늘 남은 칼로리, 체중</strong>을 선택한 서비스로 직접 보냅니다. 데이터 처리는 해당 서비스의 약관과 개인정보 처리방침을 따르며, MoveMeal은 관여하지 않습니다. API 키는 기기의 키체인에 저장됩니다.</li>
+    <li><strong>선택: 본인의 컴퓨터</strong>. '내 컴퓨터(사용자 지정 서버)'를 선택하고 직접 운영하는 AI 서버 주소를 입력하면, 위와 같은 내용이 그 서버로 전송되며 사용자가 직접 관리합니다.</li>
+  </ul>
+
+  <h2>4. 광고(무료 버전만)</h2>
+  <p>무료 버전은 Google AdMob으로 배너 광고를 표시합니다. Google은 광고를 게재하고 성과를 측정하기 위해 기기 식별자, IP 주소, 대략적인 위치, 광고 상호작용 데이터를 수집할 수 있습니다. 자세한 내용은 <a href="https://policies.google.com/technologies/partner-sites?hl=ko" rel="noopener">Google 서비스를 사용하는 사이트 또는 앱에서 수집한 정보를 Google이 사용하는 방법</a>을 참고하세요.</p>
+  <ul>
+    <li>시스템의 '앱 추적 투명성' 요청에서 허용한 경우에만 앱이 광고 식별자(IDFA)를 받아 맞춤형 광고를 표시합니다. 허용하지 않아도 맞춤형이 아닌 광고는 표시됩니다. 언제든지 '설정 → 개인정보 보호 및 보안 → 추적'에서 변경할 수 있습니다.</li>
+    <li>식사, 운동, 수면, 건강 데이터는 광고 서비스에 제공하지 않습니다.</li>
+    <li>Plus 또는 AI 요금제를 구독하면 광고를 불러오지 않으며 추적 권한도 묻지 않습니다.</li>
+  </ul>
+
+  <h2>5. 그 밖의 네트워크 연결</h2>
+  <ul>
+    <li>업데이트를 안내하기 위해 App Store에 최신 버전 번호를 조회합니다. 이 조회에는 개인 데이터가 포함되지 않습니다.</li>
+    <li>식사 알림과 단식 알림은 기기의 로컬 알림이며 어떤 서버도 거치지 않습니다.</li>
+  </ul>
+
+  <h2>6. 데이터 보관 및 삭제</h2>
+  <ul>
+    <li>앱의 '내 정보 → 로컬 데이터 삭제'로 모든 기록을 삭제하거나, 앱을 삭제할 수 있습니다.</li>
+    <li>건강 앱에 기록한 데이터는 건강 앱에서 확인하고 삭제할 수 있으며, MoveMeal의 읽기·쓰기 권한도 그곳에서 철회할 수 있습니다.</li>
+    <li>MoveMeal AI 서버는 보낸 내용을 저장하지 않으므로, 따로 삭제할 데이터가 없습니다.</li>
+  </ul>
+
+  <h2>7. 아동의 개인정보</h2>
+  <p>MoveMeal은 13세 미만 아동을 위해 설계되지 않았으며, 아동의 데이터를 의도적으로 수집하지 않습니다.</p>
+
+  <h2>8. 방침 변경</h2>
+  <p>기능을 추가하거나 데이터 처리 방식을 변경하면 이 페이지와 위의 시행일을 업데이트합니다. 이 방침은 번체 중국어판을 기준으로 하며, 다른 언어판은 참고용 번역입니다.</p>
+
+  <h2>9. 문의</h2>
+  <p>개인정보 관련 문의는 <a href="mailto:claud25315488@gmail.com">claud25315488@gmail.com</a>으로 이메일을 보내 주세요.</p>
+  </section>
 </main>
+<script>
+  // 沒指定語言（網址沒有 #）時，跳到瀏覽器語言那一段。
+  if (!location.hash) {
+    var l = (navigator.language || "").toLowerCase();
+    var id = l.indexOf("ja") === 0 ? "ja" : l.indexOf("ko") === 0 ? "ko" : l.indexOf("zh") === 0 ? "" : "en";
+    if (id) { var el = document.getElementById(id); if (el) el.scrollIntoView(); }
+  }
+</script>
 </body>
 </html>
